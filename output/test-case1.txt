@@ -1,0 +1,18 @@
+Listening on 64799
+User program running
+Ananya
+500
+150
+80
+100
+50
+Student name: Ananya
+Daily budget: 500.0
+Food Expense: 150.0
+Travel expense: 80.0
+Study Expese: 100.0
+Other Expense: 50.0
+Total Expense: 380.0
+Remaining amount: 120.0
+Budget status: Within Budget
+User program finished

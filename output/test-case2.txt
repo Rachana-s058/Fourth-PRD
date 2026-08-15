@@ -1,0 +1,18 @@
+Listening on 64819
+User program running
+Rahul
+400
+150
+100
+100
+50
+User program finished
+Student name: Rahul
+Daily budget: 400.0
+Food Expense: 150.0
+Travel expense: 100.0
+Study Expese: 100.0
+Other Expense: 50.0
+Total Expense: 400.0
+Remaining amount: 0.0
+Budget status: Budget Fully Used

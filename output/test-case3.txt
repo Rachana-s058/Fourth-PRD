@@ -1,0 +1,18 @@
+Listening on 64823
+User program running
+Kiran
+300
+140
+90
+80
+40
+User program finished
+Student name: Kiran
+Daily budget: 300.0
+Food Expense: 140.0
+Travel expense: 90.0
+Study Expese: 80.0
+Other Expense: 40.0
+Total Expense: 350.0
+Exceeded amount: 50.0
+Budget status: Budget Exceeded
